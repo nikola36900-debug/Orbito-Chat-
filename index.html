@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="description" content="Orbito — share moments, thoughts, and stories." />
+  <title>Orbito</title>
+
+  <!-- Instant saved theme restore (prevents flash before CSS renders) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('orbito_theme') || 'coral';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Favicon: Orbito mark -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='30' fill='%2314110F'/%3E%3Cpath d='M60 28c-18.8 0-34 14.3-34 32 0 7.2 2.5 13.8 6.8 19.2L26 92l15.4-4.8C46.9 90.2 53.2 92 60 92c18.8 0 34-14.3 34-32S78.8 28 60 28zm0 49c-9.9 0-18-7.6-18-17s8.1-17 18-17 18 7.6 18 17-8.1 17-18 17z' fill='%23fff'/%3E%3Cellipse cx='60' cy='60' rx='46' ry='14' transform='rotate(-22 60 60)' fill='none' stroke='%23F0471F' stroke-width='6'/%3E%3Ccircle cx='91' cy='38' r='6.5' fill='%23fff'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Outfit (fallback Urbanist) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+</head>
+<body>
+  <!-- Decorative soft pastel ambient backdrop for desktop -->
+  <div class="desktop-backdrop" aria-hidden="true">
+    <div class="backdrop-blob blob-peach"></div>
+    <div class="backdrop-blob blob-orange"></div>
+    <div class="backdrop-blob blob-blush"></div>
+    <div class="backdrop-blob blob-cream"></div>
+  </div>
+
+  <!-- App Shell (full screen on phones, centered 440px column on desktop) -->
+  <div id="app" class="app-shell">
+    <!-- Toast stack -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Scrollable active screen outlet -->
+    <main id="screen-root" class="screen-root" tabindex="-1"></main>
+
+    <!-- Floating bottom navigation bar (hidden on auth & composers) -->
+    <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Primary navigation"></nav>
+
+    <!-- Bottom sheet / modal portal -->
+    <div id="sheet-root" class="sheet-root hidden" aria-hidden="true"></div>
+  </div>
+
+  <noscript>
+    <div style="padding:2rem;text-align:center;font-family:system-ui,sans-serif;">
+      Orbito requires JavaScript to run.
+    </div>
+  </noscript>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

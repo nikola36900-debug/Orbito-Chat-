@@ -1,0 +1,291 @@
+/* =====================================================================
+   ORBITO — DESIGN TOKENS & THEMES (css/tokens.css)
+   Themes: coral (default), mono, insta, midnight, ocean, sage
+   ===================================================================== */
+
+:root,
+[data-theme="coral"] {
+  /* Brand & Accent */
+  --accent: #F0471F;
+  --accent-hover: #DC3D18;
+  --accent-soft: #FDE9E2;
+  --accent-soft-hover: #FAD8CD;
+  --accent-ring: linear-gradient(135deg, #E8643F, #F48F6B);
+  --accent-fab: #F0471F;
+  --accent-contrast: #FFFFFF;
+  --like: #F0332B;
+
+  /* Neutrals */
+  --bg: #FFFFFF;
+  --card-bg: #FFFFFF;
+  --nav-bg: #FFFFFF;
+  --surface: #F4F4F5;
+  --surface-hover: #EAEAEF;
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --text: #14110F;
+  --text-secondary: #54504C;
+  --muted: #9B9894;
+  --line: #ECEAE8;
+  --ring-seen: #D4D1CE;
+  --scrim-dark: rgba(20, 17, 15, 0.72);
+
+  /* Desktop Backdrop */
+  --backdrop-bg: linear-gradient(145deg, #F4F2E8 0%, #F9F5F1 45%, #F6ECE8 100%);
+  --blob-1: #F9B8A3;
+  --blob-2: #FBB17C;
+  --blob-3: #F3C4CE;
+  --blob-4: #F2ECBF;
+
+  /* Soft Text / Blog Card Tints */
+  --tint-peach: #FDE9E2;
+  --tint-cream: #FAF2E1;
+  --tint-slate: #EDF1F6;
+  --tint-peach-ink: #5A2214;
+  --tint-cream-ink: #4A3918;
+  --tint-slate-ink: #1E2E42;
+
+  /* Cover default gradient */
+  --cover-gradient: linear-gradient(135deg, #FBD9CE 0%, #F7EAE2 55%, #F2EDE0 100%);
+
+  /* Shadows */
+  --shadow-soft: 0 10px 30px rgba(20, 17, 15, 0.08);
+  --shadow-card: 0 8px 24px rgba(20, 17, 15, 0.06);
+  --shadow-nav: 0 8px 28px rgba(20, 17, 15, 0.11);
+  --shadow-fab: 0 10px 24px rgba(240, 71, 31, 0.36);
+  --shadow-shell: 0 28px 80px rgba(20, 17, 15, 0.14);
+
+  /* Radii */
+  --radius-card: 28px;
+  --radius-image: 22px;
+  --radius-input: 18px;
+  --radius-sheet: 28px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: "Outfit", "Urbanist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Sizing */
+  --app-max-width: 440px;
+  --nav-height: 70px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 150ms;
+  --dur-mid: 230ms;
+
+  /* Z-index layers */
+  --z-content: 1;
+  --z-sticky: 20;
+  --z-nav: 40;
+  --z-sheet: 80;
+  --z-viewer: 100;
+  --z-toast: 130;
+}
+
+/* ---- MONOCHROME THEME (Crisp editorial B&W) ---- */
+[data-theme="mono"] {
+  --accent: #141414;
+  --accent-hover: #000000;
+  --accent-soft: #EFEFEF;
+  --accent-soft-hover: #E3E3E3;
+  --accent-ring: linear-gradient(135deg, #111111, #6B6B6B);
+  --accent-fab: #141414;
+  --accent-contrast: #FFFFFF;
+  --like: #111111;
+
+  --bg: #FFFFFF;
+  --card-bg: #FFFFFF;
+  --nav-bg: #FFFFFF;
+  --surface: #F3F3F3;
+  --surface-hover: #E8E8E8;
+  --header-bg: rgba(255, 255, 255, 0.94);
+  --text: #111111;
+  --text-secondary: #4D4D4D;
+  --muted: #8A8A8A;
+  --line: #E5E5E5;
+  --ring-seen: #D4D4D4;
+
+  --backdrop-bg: linear-gradient(145deg, #F5F5F5 0%, #E9E9E9 55%, #F2F2F2 100%);
+  --blob-1: #DCDCDC;
+  --blob-2: #C9C9C9;
+  --blob-3: #E6E6E6;
+  --blob-4: #D4D4D4;
+
+  --tint-peach: #F4F4F4;
+  --tint-cream: #EBEBEB;
+  --tint-slate: #E2E2E2;
+  --tint-peach-ink: #111111;
+  --tint-cream-ink: #111111;
+  --tint-slate-ink: #111111;
+
+  --cover-gradient: linear-gradient(135deg, #E8E8E8 0%, #D4D4D4 55%, #EFEFEF 100%);
+  --shadow-fab: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+/* ---- INSTA THEME (Vibrant sunset gradient) ---- */
+[data-theme="insta"] {
+  --accent: #E1306C;
+  --accent-hover: #C8235B;
+  --accent-soft: #FCEBF2;
+  --accent-soft-hover: #F9D9E7;
+  --accent-ring: linear-gradient(45deg, #FCAF45, #F77737, #E1306C, #C13584, #833AB4);
+  --accent-fab: linear-gradient(135deg, #833AB4 0%, #E1306C 52%, #F77737 100%);
+  --accent-contrast: #FFFFFF;
+  --like: #ED4956;
+
+  --bg: #FFFFFF;
+  --card-bg: #FFFFFF;
+  --nav-bg: #FFFFFF;
+  --surface: #F5F3F7;
+  --surface-hover: #ECE7F1;
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --text: #16121A;
+  --text-secondary: #585060;
+  --muted: #988FA3;
+  --line: #ECE8F0;
+  --ring-seen: #D8D3DE;
+
+  --backdrop-bg: linear-gradient(145deg, #FDF2F8 0%, #F5F0FF 48%, #FFF4EB 100%);
+  --blob-1: #FBCFE8;
+  --blob-2: #FDBA74;
+  --blob-3: #DDD6FE;
+  --blob-4: #FDE68A;
+
+  --tint-peach: #FCECF3;
+  --tint-cream: #FFF3E6;
+  --tint-slate: #F2ECFA;
+  --tint-peach-ink: #5A1534;
+  --tint-cream-ink: #5A310F;
+  --tint-slate-ink: #351958;
+
+  --cover-gradient: linear-gradient(135deg, #FDE2EC 0%, #EEE2FA 52%, #FFEAD6 100%);
+  --shadow-fab: 0 10px 24px rgba(225, 48, 108, 0.36);
+}
+
+/* ---- MIDNIGHT THEME (Sleek dark mode) ---- */
+[data-theme="midnight"] {
+  --accent: #FF5A36;
+  --accent-hover: #FF7050;
+  --accent-soft: #2A1916;
+  --accent-soft-hover: #36211D;
+  --accent-ring: linear-gradient(135deg, #FF5A36, #FF9466);
+  --accent-fab: linear-gradient(135deg, #FF5A36, #FF7B54);
+  --accent-contrast: #FFFFFF;
+  --like: #FF4D4D;
+
+  --bg: #0B0B0F;
+  --card-bg: #16161D;
+  --nav-bg: #191922;
+  --surface: #22222D;
+  --surface-hover: #2C2C3A;
+  --header-bg: rgba(11, 11, 15, 0.9);
+  --text: #F5F5F7;
+  --text-secondary: #B8B8C4;
+  --muted: #7F7F8E;
+  --line: #272732;
+  --ring-seen: #3C3C4A;
+
+  --backdrop-bg: linear-gradient(145deg, #09090D 0%, #12101A 50%, #0D0B10 100%);
+  --blob-1: #3E1C1A;
+  --blob-2: #24193E;
+  --blob-3: #132838;
+  --blob-4: #311F16;
+
+  --tint-peach: #281B18;
+  --tint-cream: #262219;
+  --tint-slate: #1C222D;
+  --tint-peach-ink: #FFE6DF;
+  --tint-cream-ink: #F9EDD2;
+  --tint-slate-ink: #DDE8F8;
+
+  --cover-gradient: linear-gradient(135deg, #2C1B19 0%, #1C1C26 55%, #16222E 100%);
+  --shadow-soft: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.35);
+  --shadow-nav: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --shadow-fab: 0 10px 24px rgba(255, 90, 54, 0.35);
+  --shadow-shell: 0 30px 90px rgba(0, 0, 0, 0.65);
+}
+
+/* ---- OCEAN THEME (Breezy coastal blue & teal) ---- */
+[data-theme="ocean"] {
+  --accent: #0284C7;
+  --accent-hover: #0369A1;
+  --accent-soft: #E0F2FE;
+  --accent-soft-hover: #CBE8FC;
+  --accent-ring: linear-gradient(135deg, #0284C7, #14B8A6);
+  --accent-fab: linear-gradient(135deg, #0284C7 0%, #0EA5E9 55%, #14B8A6 100%);
+  --accent-contrast: #FFFFFF;
+  --like: #F43F5E;
+
+  --bg: #FFFFFF;
+  --card-bg: #FFFFFF;
+  --nav-bg: #FFFFFF;
+  --surface: #F1F6FA;
+  --surface-hover: #E3EEF6;
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --text: #0F1E2A;
+  --text-secondary: #42596B;
+  --muted: #8499A9;
+  --line: #E3ECF2;
+  --ring-seen: #C9D8E3;
+
+  --backdrop-bg: linear-gradient(145deg, #ECFEFF 0%, #F0F9FF 50%, #F0FDFA 100%);
+  --blob-1: #BAE6FD;
+  --blob-2: #99F6E4;
+  --blob-3: #C7D2FE;
+  --blob-4: #A5F3FC;
+
+  --tint-peach: #E3F4FE;
+  --tint-cream: #E6FAF6;
+  --tint-slate: #ECF0FC;
+  --tint-peach-ink: #0C4A6E;
+  --tint-cream-ink: #115E59;
+  --tint-slate-ink: #1E3A8A;
+
+  --cover-gradient: linear-gradient(135deg, #CBEAFE 0%, #D9F7F2 55%, #E7F0FD 100%);
+  --shadow-fab: 0 10px 24px rgba(2, 132, 199, 0.34);
+}
+
+/* ---- SAGE THEME (Calm botanical green) ---- */
+[data-theme="sage"] {
+  --accent: #2F6F4E;
+  --accent-hover: #255A3E;
+  --accent-soft: #E8F2EC;
+  --accent-soft-hover: #D6E8DD;
+  --accent-ring: linear-gradient(135deg, #2F6F4E, #6BA37E);
+  --accent-fab: linear-gradient(135deg, #2F6F4E, #488E67);
+  --accent-contrast: #FFFFFF;
+  --like: #E04F3E;
+
+  --bg: #FCFDFB;
+  --card-bg: #FFFFFF;
+  --nav-bg: #FFFFFF;
+  --surface: #F0F3F0;
+  --surface-hover: #E3E9E3;
+  --header-bg: rgba(252, 253, 251, 0.92);
+  --text: #16211B;
+  --text-secondary: #48584F;
+  --muted: #84928A;
+  --line: #E3E9E4;
+  --ring-seen: #CCD5CE;
+
+  --backdrop-bg: linear-gradient(145deg, #F0F6EE 0%, #F7F7EF 50%, #EAF3EC 100%);
+  --blob-1: #CBE0CE;
+  --blob-2: #E6DFB5;
+  --blob-3: #BDDAC9;
+  --blob-4: #DCEAD2;
+
+  --tint-peach: #EAF3EC;
+  --tint-cream: #F6F3E4;
+  --tint-slate: #EBF1F0;
+  --tint-peach-ink: #1B432D;
+  --tint-cream-ink: #463E1E;
+  --tint-slate-ink: #1F3B3A;
+
+  --cover-gradient: linear-gradient(135deg, #D5E8DB 0%, #EDF1E3 55%, #DFEEE6 100%);
+  --shadow-fab: 0 10px 24px rgba(47, 111, 78, 0.34);
+}
